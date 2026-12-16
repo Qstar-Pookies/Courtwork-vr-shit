@@ -1,0 +1,111 @@
+// Rebuilt from the game's compiled code. Class, field and method declarations are exact
+// (they come from the game's metadata). Method bodies are decompiled machine code: the
+// logic is the game's, but it reads like C rather than the original C#.
+
+// Namespace: SunsetCourt
+public enum UIIcon // TypeDefIndex: 2651
+{
+	// Fields
+	public int value__; // 0x0
+	public const UIIcon Home = 0;
+	public const UIIcon Court = 1;
+	public const UIIcon Social = 2;
+	public const UIIcon Shirt = 3;
+	public const UIIcon Star = 4;
+	public const UIIcon Person = 5;
+	public const UIIcon Megaphone = 6;
+	public const UIIcon Video = 7;
+	public const UIIcon Shield = 8;
+	public const UIIcon Gear = 9;
+	public const UIIcon Close = 10;
+	public const UIIcon Back = 11;
+	public const UIIcon ChevronRight = 12;
+	public const UIIcon ChevronDown = 13;
+	public const UIIcon ChevronUp = 14;
+	public const UIIcon Plus = 15;
+	public const UIIcon Minus = 16;
+	public const UIIcon Check = 17;
+	public const UIIcon Lock = 18;
+	public const UIIcon Search = 19;
+	public const UIIcon Filter = 20;
+	public const UIIcon Key = 21;
+	public const UIIcon UserPlus = 22;
+	public const UIIcon UserCheck = 23;
+	public const UIIcon Mail = 24;
+	public const UIIcon Join = 25;
+	public const UIIcon Leave = 26;
+	public const UIIcon Mic = 27;
+	public const UIIcon MicOff = 28;
+	public const UIIcon Speaker = 29;
+	public const UIIcon SpeakerOff = 30;
+	public const UIIcon Block = 31;
+	public const UIIcon Flag = 32;
+	public const UIIcon More = 33;
+	public const UIIcon Signal = 34;
+	public const UIIcon SignalOff = 35;
+	public const UIIcon Alert = 36;
+	public const UIIcon Info = 37;
+	public const UIIcon Crown = 38;
+	public const UIIcon Trophy = 39;
+	public const UIIcon Clock = 40;
+	public const UIIcon Ball = 41;
+	public const UIIcon Pants = 42;
+	public const UIIcon Shoe = 43;
+	public const UIIcon Body = 44;
+	public const UIIcon Drop = 45;
+	public const UIIcon Scissors = 46;
+	public const UIIcon Beard = 47;
+	public const UIIcon Sock = 48;
+	public const UIIcon Cap = 49;
+	public const UIIcon Glasses = 50;
+	public const UIIcon Watch = 51;
+	public const UIIcon Chain = 52;
+	public const UIIcon Backpack = 53;
+	public const UIIcon Pen = 54;
+	public const UIIcon Hanger = 55;
+	public const UIIcon Palette = 56;
+	public const UIIcon Sparkle = 57;
+	public const UIIcon Music = 58;
+	public const UIIcon Trail = 59;
+	public const UIIcon Camera = 60;
+	public const UIIcon Gamepad = 61;
+	public const UIIcon Vibrate = 62;
+	public const UIIcon Eye = 63;
+	public const UIIcon Refresh = 64;
+	public const UIIcon Globe = 65;
+	public const UIIcon Ruler = 66;
+	public const UIIcon Move = 67;
+	public const UIIcon Sun = 68;
+	public const UIIcon Display = 69;
+	public const UIIcon Gauge = 70;
+	public const UIIcon Pause = 71;
+	public const UIIcon Chat = 72;
+	public const UIIcon Bag = 73;
+	public const UIIcon Calendar = 74;
+	public const UIIcon Bars = 75;
+	public const UIIcon Locker = 76;
+	public const UIIcon Hash = 77;
+	public const UIIcon IdCard = 78;
+	public const UIIcon Spinner = 79;
+	public const UIIcon Dot = 80;
+	public const UIIcon Bolt = 81;
+	public const UIIcon TextSize = 82;
+	public const UIIcon Motion = 83;
+	public const UIIcon Hand = 84;
+	public const UIIcon Turn = 85;
+	public const UIIcon Jump = 86;
+	public const UIIcon Wrist = 87;
+	public const UIIcon Power = 88;
+	public const UIIcon Moon = 89;
+	public const UIIcon Bell = 90;
+	public const UIIcon Target = 91;
+	public const UIIcon Flame = 92;
+	public const UIIcon Coin = 93;
+	public const UIIcon History = 94;
+	public const UIIcon Grid = 95;
+	public const UIIcon Edit = 96;
+	public const UIIcon Play = 97;
+	public const UIIcon Users = 98;
+	public const UIIcon Discord = 99;
+}
+
