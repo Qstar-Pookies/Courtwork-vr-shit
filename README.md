@@ -1,7 +1,3 @@
-# Courtwork-vr-shit
-Fuck courtwork vr and their shitty ass vibecoded game 
-
-==========================================================
 # Courtwork vr game info 
 
 Unity Version: 6000.6.9f1
